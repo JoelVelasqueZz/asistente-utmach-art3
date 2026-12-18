@@ -1,0 +1,4 @@
+__pycache__/
+.estado_despliegue
+deploy_log.jsonl
+resultados/

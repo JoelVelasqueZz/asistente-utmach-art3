@@ -1,0 +1,38 @@
+[
+  {
+    "archivo": "CES_Reglamento_Regimen_Academico.pdf",
+    "sha256": "0864ee98cdc551c50f907a8ba2a6b41e2b721f44e9299c16411a911b1c034957",
+    "fragmentos": 144,
+    "indexado": "2026-12-07"
+  },
+  {
+    "archivo": "UTMACH_Reglamento_Matricula_Grado.pdf",
+    "sha256": "fd2ff04b21038b17b688aa0d2fdf70a133adc0de48db9da0dc41bc96b5ac335c",
+    "fragmentos": 51,
+    "indexado": "2026-12-07"
+  },
+  {
+    "archivo": "UTMACH_Reglamento_Practicas_Preprofesionales.pdf",
+    "sha256": "d4164af39bbc040cdd1e0172dbf5a0a72e8101463c90e2c12dff418f6b9e1d33",
+    "fragmentos": 50,
+    "indexado": "2026-12-07"
+  },
+  {
+    "archivo": "UTMACH_Reglamento_Regimen_Academico.pdf",
+    "sha256": "b78d90dbdd11c5eb67d5180703bb09156440390796c5d56bca7ddf48822f582b",
+    "fragmentos": 264,
+    "indexado": "2026-12-07"
+  },
+  {
+    "archivo": "UTMACH_Reglamento_Tasas_Aranceles.pdf",
+    "sha256": "f2a671588dbf3c9cbb5932b9fe24fcf3d81b3238f4781b79242d7eba0e08e8e8",
+    "fragmentos": 65,
+    "indexado": "2026-12-07"
+  },
+  {
+    "archivo": "UTMACH_Reglamento_Titulacion.pdf",
+    "sha256": "919fdcac4c5698945e1627094fcf8d30d21913b1445b0283393cb541b9ffd984",
+    "fragmentos": 103,
+    "indexado": "2026-12-07"
+  }
+]
